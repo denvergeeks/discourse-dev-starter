@@ -3,3 +3,6 @@ en:
     description: Starter theme component for local Discourse theme development
     settings:
       example_setting: A description of a setting.
+  header_button:
+    title: Dev Starter
+    toast: Hello from the Dev Starter theme component!
